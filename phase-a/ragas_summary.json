@@ -1,0 +1,8 @@
+{
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.4430273809523808,
+  "context_precision": 0.6384285714285715,
+  "context_recall": 0.6802059218088822,
+  "eval_mode": "local_overlap_fallback",
+  "estimated_cost_usd": 0.0
+}

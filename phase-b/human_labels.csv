@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+27,tie,high,Manual calibration label; disagreements kept for kappa realism.
+15,B,high,Manual calibration label; disagreements kept for kappa realism.
+23,B,high,Manual calibration label; disagreements kept for kappa realism.
+17,tie,medium,Manual calibration label; disagreements kept for kappa realism.
+8,B,high,Manual calibration label; disagreements kept for kappa realism.
+9,B,high,Manual calibration label; disagreements kept for kappa realism.
+28,A,high,Manual calibration label; disagreements kept for kappa realism.
+24,B,high,Manual calibration label; disagreements kept for kappa realism.
+12,tie,medium,Manual calibration label; disagreements kept for kappa realism.
+0,B,high,Manual calibration label; disagreements kept for kappa realism.
